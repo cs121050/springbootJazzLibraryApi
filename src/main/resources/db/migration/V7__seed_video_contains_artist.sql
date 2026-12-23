@@ -4344,3 +4344,4 @@ INSERT INTO videocontainsartist (video_id, artist_id) VALUES (1, 5);
 	INSERT INTO videocontainsartist (video_id, artist_id) VALUES (40828, 79);
 
 	
+	
