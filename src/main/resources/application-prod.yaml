@@ -10,7 +10,6 @@ spring:
     locations: classpath:db/migration
     baseline-on-migrate: true
     baseline-version: 0
-	
 
   jpa:
     hibernate:
@@ -20,7 +19,7 @@ spring:
     show-sql: false
     open-in-view: false
     #defer-datasource-initialization: true  # Wait for JPA to create tables first
-  
+
   sql:
     init:
       mode: never
