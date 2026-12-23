@@ -57,6 +57,8 @@ public class AlbumWithArtistDTO extends AlbumDTO {
                         aca.getArtist().getSpotify_playlist_id(),
                         aca.getArtist().getDiscogs_id(),
                         aca.getArtist().getWikipedia_url(),
+                        aca.getArtist().getBirth_date(),
+                        aca.getArtist().getBirthyear(),
                         //aca.getArtist().getThumbnail_url(),
                         //aca.getArtist().getImage_author(),
                         //aca.getArtist().getImage_license(),
