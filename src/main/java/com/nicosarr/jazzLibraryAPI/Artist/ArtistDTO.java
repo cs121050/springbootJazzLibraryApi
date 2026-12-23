@@ -1,5 +1,7 @@
 package com.nicosarr.jazzLibraryAPI.Artist;
 
+import java.time.LocalDate;
+
 public class ArtistDTO {
     private int artist_id;
     private String artist_name;
@@ -10,6 +12,8 @@ public class ArtistDTO {
     private String spotify_playlist_id;
     private Integer discogs_id;
     private String wikipedia_url;
+    private LocalDate birth_date;
+    private Integer birthyear;
     // New fields
     //private String artist_fullname;
     //private String thumbnail_url;
@@ -26,6 +30,7 @@ public class ArtistDTO {
     public ArtistDTO(int artist_id, String artist_name, String artist_surname, 
                      Integer artist_rank, int instrument_id, String musicbrainz_uuid,
                      String spotify_playlist_id, Integer discogs_id, String wikipedia_url,
+                     LocalDate birth_date, Integer birthyear,
                      String wikipedia_data, String wikidata_id
 					//String name_variations, String bands_under_this_artist,
 					//String image_author, String image_license,
@@ -46,6 +51,8 @@ public class ArtistDTO {
         //this.image_source_url = image_source_url;
         this.wikipedia_data = wikipedia_data;
         this.wikidata_id = wikidata_id;
+        this.birth_date = birth_date;
+        this.birthyear = birthyear;
         //this.artist_fullname = artist_fullname;
         //this.name_variations = name_variations;
         //this.bands_under_this_artist = bands_under_this_artist;
@@ -62,6 +69,8 @@ public class ArtistDTO {
             artist.getSpotify_playlist_id(),
             artist.getDiscogs_id(),
             artist.getWikipedia_url(),
+            artist.getBirth_date(),
+            artist.getBirthyear(),
             //artist.getThumbnail_url(),
             //artist.getImage_author(),
             //artist.getImage_license(),
@@ -101,6 +110,24 @@ public class ArtistDTO {
 
     public String getWikipedia_url() { return wikipedia_url; }
     public void setWikipedia_url(String wikipedia_url) { this.wikipedia_url = wikipedia_url; }
+
+    
+    
+	public LocalDate getBirth_date() {
+		return birth_date;
+	}
+
+	public void setBirth_date(LocalDate birth_date) {
+		this.birth_date = birth_date;
+	}
+
+	public Integer getBirthyear() {
+		return birthyear;
+	}
+
+	public void setBirthyear(Integer birthyear) {
+		this.birthyear = birthyear;
+	}
 
 	public String getWikipedia_data() {
 		return wikipedia_data;
