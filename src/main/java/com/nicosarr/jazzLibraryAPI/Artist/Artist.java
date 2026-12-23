@@ -58,13 +58,13 @@ public class Artist extends BaseAuditEntity {
 
     @Column(name = "wikipedia_url")
     private String wikipedia_url;
-    
+
     @Column(name = "birth_date")
     private LocalDate birth_date;
 
     @Column(name = "birthyear")
     private Integer birthyear;
-
+    
     // New fields for thumbnail and attribution
     @Column(name = "thumbnail_url", length = 1000)
     private String thumbnail_url;
@@ -109,10 +109,37 @@ public class Artist extends BaseAuditEntity {
     public Artist() {}
 
     public Artist(int artist_id, String artist_name, String artist_surname, int instrument_id, Integer artist_rank,
+            String musicbrainz_uuid, String spotify_playlist_id, Integer discogs_id, String wikipedia_url,
+            String thumbnail_url, String image_author, String image_license, 
+            String image_source_url, String wikipedia_data, String wikidata_id, String artist_fullname,
+            String bands_under_this_artist, String name_variations, LocalDate birth_date, Integer birthyear ) {
+	  this.artist_id = artist_id;
+	  this.artist_name = artist_name;
+	  this.artist_surname = artist_surname;
+	  this.instrument_id = instrument_id;	   	
+	  this.artist_rank = artist_rank;	
+	  this.musicbrainz_uuid = musicbrainz_uuid;
+	  this.spotify_playlist_id = spotify_playlist_id;
+	  this.discogs_id = discogs_id;	 
+	  this.wikipedia_url = wikipedia_url;
+	  this.thumbnail_url = thumbnail_url;
+	  this.image_author = image_author;
+	  this.image_license = image_license;
+	  this.image_source_url = image_source_url;
+	  this.wikipedia_data = wikipedia_data;
+	  this.wikidata_id = wikidata_id;
+	  this.artist_fullname = artist_fullname;
+	  this.bands_under_this_artist = bands_under_this_artist;
+	  this.name_variations = name_variations;
+	  this.birth_date = birth_date;
+	  this.birthyear = birthyear;
+	}
+    
+    public Artist(int artist_id, String artist_name, String artist_surname, int instrument_id, Integer artist_rank,
                   String musicbrainz_uuid, String spotify_playlist_id, Integer discogs_id, String wikipedia_url,
                   String thumbnail_url, String image_author, String image_license, 
                   String image_source_url, String wikipedia_data, String wikidata_id, String artist_fullname,
-                  String bands_under_this_artist, String name_variations, LocalDate birth_date, Integer birthyear ) {
+                  String bands_under_this_artist, String name_variations ) {
         this.artist_id = artist_id;
         this.artist_name = artist_name;
         this.artist_surname = artist_surname;
@@ -131,8 +158,6 @@ public class Artist extends BaseAuditEntity {
 		this.artist_fullname = artist_fullname;
 		this.bands_under_this_artist = bands_under_this_artist;
 		this.name_variations = name_variations;
-		this.birth_date = birth_date;
-		this.birthyear = birthyear;
     }
 
     public Artist(String artist_name, String artist_surname, int instrument_id, Integer artist_rank,
@@ -156,9 +181,6 @@ public class Artist extends BaseAuditEntity {
 		this.wikidata_id = wikidata_id;
 		this.artist_fullname = artist_fullname;
 		this.bands_under_this_artist = bands_under_this_artist;
-		this.name_variations = name_variations;
-		this.birth_date = birth_date;
-		this.birthyear = birthyear;
         
     }
 
@@ -297,15 +319,13 @@ public class Artist extends BaseAuditEntity {
 		this.birthyear = birthyear;
 	}
 
-	 @Override
-	    public String toString() {
-	        return "Artist [artist_id=" + artist_id + ", discogs_id=" + discogs_id
-	                + ", artist_name=" + artist_name + ", artist_surname=" + artist_surname
-	                + ", artist_fullname=" + artist_fullname
-	                + ", artist_rank=" + artist_rank + ", musicbrainz_uuid=" + musicbrainz_uuid
-	                + ", spotify_playlist_id=" + spotify_playlist_id + ", wikipedia_url=" + wikipedia_url
-	                + ", birth_date=" + birth_date + ", birthyear=" + birthyear
-	                + ", instrument=" + instrument + ", instrument_id=" + instrument_id
-	                + ", videoContainsArtists=" + videoContainsArtists + ", quotes=" + quotes + "]";
-	    }
-	}
+	@Override
+    public String toString() {
+        return "Artist [artist_id=" + artist_id + ", discogs_id=" + discogs_id + ", artist_name=" + artist_name
+                + ", artist_surname=" + artist_surname + ", artist_rank=" + artist_rank + ", musicbrainz_uuid="
+                + musicbrainz_uuid + ", spotify_playlist_id=" + spotify_playlist_id + ", wikipedia_url=" + wikipedia_url
+                + ", thumbnail_url=" + thumbnail_url + ", image_author=" + image_author + ", image_license=" + image_license
+                + ", image_source_url=" + image_source_url + ", instrument=" + instrument + ", instrument_id=" + instrument_id
+                + ", videoContainsArtists=" + videoContainsArtists + ", quotes=" + quotes + "]";
+    }
+}
