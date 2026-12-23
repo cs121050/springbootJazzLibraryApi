@@ -31,19 +31,21 @@
 	SELECT setval('instrument_instrument_id_seq', (SELECT max(instrument_id) FROM instrument));
 
 	--duration;
-	INSERT INTO Duration (duration_id, duration_name, duration_description) VALUES (1, 'very short', '5');
-	INSERT INTO Duration (duration_id, duration_name, duration_description) VALUES (2, 'short', '5to15');
-	INSERT INTO Duration (duration_id, duration_name, duration_description) VALUES (3, 'medium', '15to30');
-	INSERT INTO Duration (duration_id, duration_name, duration_description) VALUES (4, 'long', '30to60');
-	INSERT INTO Duration (duration_id, duration_name, duration_description) VALUES (5, 'very long', 'moreThan60');
-	
+	INSERT INTO Duration (duration_id, duration_name, duration_description) VALUES (1, 'very short', '<5''');
+	INSERT INTO Duration (duration_id, duration_name, duration_description) VALUES (2, 'short', '5''-15''');
+	INSERT INTO Duration (duration_id, duration_name, duration_description) VALUES (3, 'medium', '15''-30''');
+	INSERT INTO Duration (duration_id, duration_name, duration_description) VALUES (4, 'long', '30''-60''');
+	INSERT INTO Duration (duration_id, duration_name, duration_description) VALUES (5, 'very long', '>60''');
+
 	SELECT setval('duration_duration_id_seq', (SELECT max(duration_id) FROM duration));
 	
 	--type;
 	INSERT INTO type (type_id, type_name) VALUES (1, 'interview');
 	INSERT INTO type (type_id, type_name) VALUES (2, 'movie');
 	INSERT INTO type (type_id, type_name) VALUES (3, 'lecture');
-	INSERT INTO type (type_id, type_name) VALUES (4, 'music');
+	INSERT INTO type (type_id, type_name) VALUES (4, 'release');
+	INSERT INTO type (type_id, type_name) VALUES (5, 'live');
+
 	
 	SELECT setval('type_type_id_seq', (SELECT max(type_id) FROM type));
 	
