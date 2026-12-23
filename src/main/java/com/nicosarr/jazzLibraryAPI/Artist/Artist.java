@@ -139,7 +139,7 @@ public class Artist extends BaseAuditEntity {
                   String musicbrainz_uuid, String spotify_playlist_id, Integer discogs_id, String wikipedia_url,
                   String thumbnail_url, String image_author, String image_license, String image_source_url, 
                   String wikipedia_data, String wikidata_id, String artist_fullname, 
-                  String bands_under_this_artist, LocalDate birth_date, Integer birthyear ) {
+                  String bands_under_this_artist) {
         this.artist_name = artist_name;
         this.artist_surname = artist_surname;
         this.instrument_id = instrument_id;	   	
